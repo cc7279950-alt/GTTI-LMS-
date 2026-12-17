@@ -4,6 +4,8 @@
 
 Futuristic hologram institute management system for **GTTI Rahim Yar Khan**, designed and built by **CHAND**.
 
+**Live demo:** https://cc7279950-alt.github.io/GTTI-LMS-/
+
 One hologram system with 4 roles, 20 trades, photo login, card-scan attendance, fees, results and a Cash Book.
 
 ## Features
@@ -38,8 +40,8 @@ First login with a demo PIN forces you to set a new PIN. Write the new PIN down,
 
 The complete system is one self-contained HTML file with all images and logo embedded:
 
-1. Download `gtti-lms-preview.html`
-2. Open it in any modern browser, or upload it to GitHub Pages as `index.html`
+1. Open `index.html` in any modern browser, or visit the live GitHub Pages demo
+2. Upload `index.html` together with this `README.md` to GitHub Pages to deploy the demo
 
 No build step, no separate assets folder.
 
